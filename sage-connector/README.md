@@ -25,7 +25,7 @@ Un deuxième passage sans changement dans Sage n'écrit rien.
 | Donnée | Règle |
 |---|---|
 | Correspondance | SKU de la variante Shopify = `AR_Ref`, sans tenir compte de la casse ni des espaces |
-| Prix | Prix de la fiche article (ou d'une catégorie tarifaire). Conversion HT ↔ TTC automatique selon le réglage de taxes Shopify, avec le taux de TVA Sage de l'article ou de sa famille. 3 décimales (TND). |
+| Prix | Prix de la fiche article Sage **TTC (TVA 19 %)** moins la **remise web de 10 %** (`prices.web_discount_percent`). Exemple : fiche 238,000 TTC → 214,200 sur le site, avec 238,000 affiché barré (`prices.compare_at_price`). Conversion HT ↔ TTC automatique si la boutique Shopify est réglée en HT. 3 décimales (TND). |
 | Stock | Somme des dépôts choisis (Dépôt Principal par défaut, **sans REBUT ni BACKLINE**). Mode « disponible » = réel − réservé − en préparation. |
 | Produits Shopify sans article Sage | Ignorés (listés dans un rapport) |
 | Articles Sage absents de Shopify | Ignorés (listés dans un rapport, pratique pendant la migration) |
@@ -56,6 +56,19 @@ Saisissez donc chaque vente web dans Sage, comme une vente en magasin.
 ---
 
 ## Installation (Windows Server 2019)
+
+### 0. Diagnostic du serveur (version de PHP, SQL Server, ODBC)
+
+Double-cliquez sur `windows\0-diagnostic.bat` (de préférence *Exécuter en tant qu'administrateur*).
+Le script ne modifie rien. Il affiche, et enregistre dans `windows\diagnostic.txt` :
+
+- toutes les installations de PHP trouvées (y compris celle utilisée par IIS), avec la version,
+  32/64 bits et la présence des extensions `curl`, `mbstring`, `pdo_sqlsrv`, `pdo_odbc` ;
+- les instances SQL Server, les pilotes et les sources ODBC (dont `DP_SAGE100_SQL_Server`) ;
+- un test de connexion à `SONOMUSIC-SRV\SAGE100`, base `SONO_STORE`, avec le nombre d'articles et de dépôts.
+
+À la main, dans une invite de commandes : `php -v` (si PHP est dans le PATH), ou `where php`
+pour trouver son emplacement. Si rien ne s'affiche, PHP n'est pas installé : passez à l'étape 1.
 
 ### 1. PHP
 
@@ -104,7 +117,7 @@ Valeurs essentielles :
 
 | Clé | Exemple |
 |---|---|
-| `sage.dsn` | `sqlsrv:Server=localhost\SAGE100;Database=SONO_STORE;TrustServerCertificate=1` |
+| `sage.dsn` | `sqlsrv:Server=SONOMUSIC-SRV\SAGE100;Database=SONO_STORE;TrustServerCertificate=1` |
 | `sage.user` / `sage.password` | vide = authentification Windows |
 | `shopify.shop` | `sonomusic.myshopify.com` (domaine **technique**, pas `store.sonomusic.tn`) |
 | `shopify.client_id` / `client_secret` | identifiants du Dev Dashboard |
@@ -112,6 +125,8 @@ Valeurs essentielles :
 | `shopify.ca_bundle` | `C:\php\cacert.pem` |
 | `stock.depots` | `[1]` = Dépôt Principal |
 | `stock.mode` | `available` (recommandé), `real` ou `forecast` |
+| `prices.web_discount_percent` | `10` (remise web) |
+| `prices.compare_at_price` | `true` = prix fiche affiché barré |
 
 `config/config.php` contient vos secrets. Il est exclu de Git : ne le partagez pas.
 
@@ -121,6 +136,7 @@ Dans `windows\parametres.bat`, indiquez le chemin de `php.exe` si ce n'est pas `
 
 | Étape | Double-clic | Commande |
 |---|---|---|
+| Diagnostic du serveur | `windows\0-diagnostic.bat` | — |
 | Vérifier les connexions, lister les dépôts, taxes et emplacements | `windows\1-verifier.bat` | `php bin\sync.php check` |
 | Simulation complète, puis lecture des CSV dans Excel | `windows\2-simulation.bat` | `php bin\sync.php run --dry-run` |
 | Tester sur une ou deux références | — | `php bin\sync.php run --sku=10531,12001` |
@@ -185,7 +201,7 @@ Codes retour : `0` OK, `1` erreurs, `2` configuration invalide, `3` synchronisat
 ## Développement
 
 ```bash
-php tests/run.php     # 28 tests : fausse base Sage (SQLite) + faux serveur Shopify, aucun accès réel
+php tests/run.php     # 32 tests : fausse base Sage (SQLite) + faux serveur Shopify, aucun accès réel
 ```
 
 ```

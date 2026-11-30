@@ -18,9 +18,11 @@ return [
     'sage' => [
         // Recommandé : pilote Microsoft pdo_sqlsrv (Microsoft Drivers for PHP for SQL Server)
         //   Nom de l'instance : visible dans Sage > Fichier > À propos, ou dans le DSN ODBC SONO_STORE
-        'dsn' => 'sqlsrv:Server=localhost\\SAGE100;Database=SONO_STORE;TrustServerCertificate=1',
+        // Serveur Sono Music : SONOMUSIC-SRV\SAGE100 — base = nom du fichier société (SONO_STORE.gcm)
+        'dsn' => 'sqlsrv:Server=SONOMUSIC-SRV\\SAGE100;Database=SONO_STORE;TrustServerCertificate=1',
         // Alternative : réutiliser le DSN ODBC déjà utilisé par XYConnect (PHP et DSN de même architecture 32/64 bits)
         // 'dsn' => 'odbc:SONO_STORE',
+        // ou via le DSN Sage : 'odbc:DP_SAGE100_SQL_Server' (même architecture 32/64 bits que PHP)
 
         // Vide = authentification Windows (le compte qui exécute la tâche planifiée doit avoir accès à la base)
         'user' => '',
@@ -78,11 +80,20 @@ return [
         // Catégorie tarifaire Sage (F_ARTCLIENT.AC_Categorie) pour le prix Web. null = prix de la fiche article.
         'price_category' => null,
 
+        // Remise appliquée sur le site web : prix Shopify = prix fiche Sage × (1 - remise)
+        // Sono Music : fiche Sage TTC (TVA 19 %) et -10 % sur le web  =>  238,000 TTC devient 214,200
+        'web_discount_percent' => 10,
+
+        // true = le prix fiche (sans remise) est affiché barré dans Shopify (« Prix avant réduction »)
+        // false = le champ prix barré de Shopify n'est jamais touché
+        'compare_at_price' => true,
+
         // 'auto' = lu dans Shopify (Paramètres > Taxes). Forcer true (TTC) / false (HT) si besoin.
+        // Recommandé : boutique en prix TTC (comme la fiche Sage) => aucune conversion de TVA.
         'shop_taxes_included' => 'auto',
 
         // Taux utilisé si un article n'a aucun taux de TVA dans Sage (null = l'article est ignoré)
-        'default_tax_rate' => null,
+        'default_tax_rate' => 19,
 
         // Le dinar a 3 décimales
         'decimals' => 3,

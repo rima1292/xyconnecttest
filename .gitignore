@@ -1,3 +1,4 @@
 # Connecteur Sage -> Shopify : secrets et données d'exécution
 sage-connector/config/config.php
 sage-connector/var/
+sage-connector/windows/diagnostic.txt

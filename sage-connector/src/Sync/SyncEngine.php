@@ -65,7 +65,11 @@ final class SyncEngine
             defaultTaxRate: $this->config->get('prices.default_tax_rate') === null ? null : (float) $this->config->get('prices.default_tax_rate'),
             decimals: $this->config->int('prices.decimals', 3),
             roundTo: (float) $this->config->get('prices.round_to', 0),
+            discountPercent: (float) $this->config->get('prices.web_discount_percent', 0),
         );
+        if ($doPrices && $prices->discountPercent() > 0) {
+            $this->logger->info(sprintf('Remise web appliquée : -%s %% sur le prix de la fiche Sage', rtrim(rtrim(number_format($prices->discountPercent(), 2, '.', ''), '0'), '.')));
+        }
 
         // ---- 2. Lecture Sage ------------------------------------------------------
         $articles = $this->sage->articles($options->skus);
@@ -181,6 +185,7 @@ final class SyncEngine
         $maxChange = (float) $this->config->get('prices.max_change_percent', 50);
         $syncCost = $this->config->bool('prices.sync_cost', false);
         $syncTaxable = $this->config->bool('prices.sync_taxable', false);
+        $syncCompareAt = $this->config->bool('prices.compare_at_price', false);
         $decimals = $prices->decimals();
 
         foreach ($pairs as [$variant, $article]) {
@@ -202,6 +207,7 @@ final class SyncEngine
                 $changePercent = $variant->price > 0 ? abs($target - $variant->price) / $variant->price * 100 : 0.0;
                 if ($maxChange > 0 && $variant->price > 0 && $changePercent > $maxChange && !$options->force) {
                     $report->inc('prix_bloques');
+                    $report->blockedSkus[$variant->sku] = true;
                     $report->addChange(
                         $variant->sku, $variant->productTitle, 'prix',
                         Text::decimal($variant->price, $decimals), Text::decimal($target, $decimals),
@@ -213,6 +219,27 @@ final class SyncEngine
                     $report->addChange(
                         $variant->sku, $variant->productTitle, 'prix',
                         Text::decimal($variant->price, $decimals), $input['price'], $options->dryRun ? 'simulé' : 'à envoyer'
+                    );
+                }
+            }
+
+            // Prix barré (« Prix avant réduction ») = prix fiche sans remise, uniquement si une remise web existe
+            if ($syncCompareAt && !isset($report->blockedSkus[$variant->sku])) {
+                $regular = $prices->discountPercent() > 0 ? $prices->regular($article)[0] : null;
+                if ($regular !== null && $prices->equals($regular, $target)) {
+                    $regular = null; // remise arrondie à zéro : pas de prix barré
+                }
+                $current = $variant->compareAtPrice;
+                $differs = $regular === null
+                    ? ($current !== null && $current > 0)
+                    : ($current === null || !$prices->equals($current, $regular));
+                if ($differs) {
+                    $input['compareAtPrice'] = $regular === null ? null : Text::decimal($regular, $decimals);
+                    $report->addChange(
+                        $variant->sku, $variant->productTitle, 'prix barré',
+                        $current === null ? '' : Text::decimal($current, $decimals),
+                        $regular === null ? '(aucun)' : (string) $input['compareAtPrice'],
+                        $options->dryRun ? 'simulé' : 'à envoyer'
                     );
                 }
             }

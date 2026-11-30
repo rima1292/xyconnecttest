@@ -162,6 +162,9 @@ final class FakeShopify implements HttpTransport
             if (isset($input['price'])) {
                 $this->variants[$id]['price'] = $input['price'];
             }
+            if (array_key_exists('compareAtPrice', $input)) {
+                $this->variants[$id]['compareAtPrice'] = $input['compareAtPrice'];
+            }
             if (isset($input['taxable'])) {
                 $this->variants[$id]['taxable'] = $input['taxable'];
             }

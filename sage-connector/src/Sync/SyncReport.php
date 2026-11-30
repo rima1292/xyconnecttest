@@ -21,6 +21,9 @@ final class SyncReport
     /** @var list<array{0:string,1:string,2:string}> */
     public array $duplicates = [];
 
+    /** @var array<string, true> SKU dont le prix a été bloqué par le garde-fou (prix barré non modifié non plus) */
+    public array $blockedSkus = [];
+
     public bool $aborted = false;
     public ?string $abortReason = null;
     public float $startedAt;

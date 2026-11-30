@@ -80,6 +80,10 @@ function testConfig(array $overrides = []): Config
     $base['shopify']['client_id'] = 'client';
     $base['shopify']['client_secret'] = 'secret';
     $base['shopify']['location'] = 'Dépôt Principal';
+    // Base neutre pour les tests génériques ; les tests de remise surchargent explicitement
+    $base['prices']['web_discount_percent'] = 0;
+    $base['prices']['compare_at_price'] = false;
+    $base['prices']['default_tax_rate'] = null;
     $config = new Config($base);
     foreach ($overrides as $key => $value) {
         $config = $config->with($key, $value);
@@ -160,6 +164,22 @@ test('PriceCalculator : HT->TTC, TTC->HT, arrondi, TVA manquante', function (): 
     eq([10710.0, null], (new PriceCalculator(true, null, 3, 1.0))->target($art(9000.3, false, 19)));
     ok($ttcShop->equals(10.0004, 10.0), 'égalité à 3 décimales');
     ok(!$ttcShop->equals(10.001, 10.0), 'différence de 1 millime');
+});
+
+test('PriceCalculator : remise web 10 % sur prix fiche TTC', function (): void {
+    $art = fn (float $p, bool $ttc, ?float $rate) => new SageArticle('R', 'D', $p, $ttc, 0, $rate, true, false, true, false);
+    $calc = new PriceCalculator(true, 19.0, 3, 0.0, 10.0);
+    eq([214.2, null], $calc->target($art(238, true, 19)), '238 TTC - 10 %');
+    eq([238.0, null], $calc->regular($art(238, true, 19)), 'prix normal sans remise');
+    eq([9639.0, null], $calc->target($art(10710, true, 19)));
+    eq([180.0, null], (new PriceCalculator(false, 19.0, 3, 0.0, 10.0))->target($art(238, true, 19)), 'boutique HT : 238/1.19*0.9');
+    eq([214.0, null], (new PriceCalculator(true, 19.0, 3, 1.0, 10.0))->target($art(238, true, 19)), 'arrondi au dinar');
+    try {
+        new PriceCalculator(true, null, 3, 0.0, 100.0);
+        ok(false, 'remise de 100 % acceptée');
+    } catch (InvalidArgumentException) {
+        ok(true, '');
+    }
 });
 
 test('Config : notation pointée et surcharge', function (): void {
@@ -460,6 +480,59 @@ test('--sku : seules les références demandées', function (): void {
     eq('10710.000', $fake->variantBySku('10531')['price']);
     eq('119.000', $fake->variantBySku('116-15')['price'], 'non traité');
     eq(2, $fake->variantBySku('116-15')['level']['on_hand'], 'non traité');
+});
+
+test('Remise web 10 % + prix barré (cas Sono Music : fiche TTC, boutique TTC)', function (): void {
+    $fake = new FakeShopify();
+    $fake->taxesIncluded = true;
+    $fake->addVariant('12001', 238.0, 10);   // fiche Sage 238 TTC
+    $fake->addVariant('116-15', 119.0, 0);   // fiche Sage 100 HT -> 119 TTC
+    $config = testConfig(['prices.web_discount_percent' => 10, 'prices.compare_at_price' => true]);
+    $report = engine($fake, $config)->run(new SyncOptions());
+    eq('214.200', $fake->variantBySku('12001')['price'], '238 - 10 %');
+    eq('238.000', $fake->variantBySku('12001')['compareAtPrice'], 'prix barré = prix fiche');
+    eq('107.100', $fake->variantBySku('116-15')['price'], '119 - 10 %');
+    eq('119.000', $fake->variantBySku('116-15')['compareAtPrice']);
+    ok(!$report->hasErrors(), 'aucune erreur');
+
+    // Second passage : rien à réécrire
+    $before = count($fake->calls);
+    engine($fake, $config)->run(new SyncOptions());
+    $mutations = array_filter(array_slice($fake->calls, $before), static fn ($c) => str_contains($c['query'], 'mutation'));
+    eq(0, count($mutations), 'idempotent avec remise');
+
+    // Fin de la remise : prix normal remis et prix barré retiré
+    engine($fake, testConfig(['prices.web_discount_percent' => 0, 'prices.compare_at_price' => true]))->run(new SyncOptions());
+    eq('238.000', $fake->variantBySku('12001')['price']);
+    eq(null, $fake->variantBySku('12001')['compareAtPrice'], 'prix barré retiré');
+});
+
+test('Remise web sans prix barré : compareAtPrice jamais touché', function (): void {
+    $fake = new FakeShopify();
+    $id = $fake->addVariant('12001', 238.0, 10);
+    $fake->variants[$id]['compareAtPrice'] = '300.000'; // saisi à la main dans Shopify
+    engine($fake, testConfig(['prices.web_discount_percent' => 10]))->run(new SyncOptions());
+    eq('214.200', $fake->variantBySku('12001')['price']);
+    eq('300.000', $fake->variantBySku('12001')['compareAtPrice'], 'prix barré manuel conservé');
+});
+
+test('Configuration livrée (config.dist.php) = réglages Sono Music', function (): void {
+    $dist = new Config(require dirname(__DIR__) . '/config/config.dist.php');
+    eq(10, $dist->get('prices.web_discount_percent'));
+    eq(true, $dist->get('prices.compare_at_price'));
+    eq(19, $dist->get('prices.default_tax_rate'));
+    eq([1], $dist->get('stock.depots'));
+    ok(str_contains((string) $dist->get('sage.dsn'), 'SONOMUSIC-SRV\\SAGE100'), 'serveur SQL');
+
+    // Bout en bout avec ces réglages : fiche 238 TTC -> 214,200 sur le site, 238 barré
+    $fake = new FakeShopify();
+    $fake->addVariant('12001', 238.0, 10);
+    $config = $dist->with('sage.dsn', 'sqlite::memory:')
+        ->with('shopify.shop', 'sono-test')->with('shopify.client_id', 'client')->with('shopify.client_secret', 'secret')
+        ->with('shopify.location', 'Dépôt Principal');
+    engine($fake, $config)->run(new SyncOptions());
+    eq('214.200', $fake->variantBySku('12001')['price']);
+    eq('238.000', $fake->variantBySku('12001')['compareAtPrice']);
 });
 
 test('Coût d\'achat et « taxable » si activés', function (): void {
