@@ -1,0 +1,912 @@
+﻿ - 00:30:00 / Lancement de XY-Connect...
+ - 00:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 00:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 00:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 00:30:00 / Import des commandes Web : Début de traitement 
+ - 00:31:01 / Erreur lors de la récupération du fichier {clients / commandes} ! Le serveur distant a retourné une erreur : (503) Serveur non disponible. : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 00:31:01 / 
+ - 00:31:01 / Import des commandes Web : Fin de traitement 
+
+ - 00:31:01 / Fermeture de XY-Connect...
+ - 00:31:01 / Erreur interne ! : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 00:31:01 / 
+ - 01:30:00 / Lancement de XY-Connect...
+ - 01:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 01:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 01:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 01:30:00 / Import des commandes Web : Début de traitement 
+ - 01:30:00 / Import des commandes Web : 0 commandes à importer !
+ - 01:30:02 / Import des commandes Web : Fin de traitement 
+
+ - 01:30:02 / Synchronisation des données ERP : Début de traitement 
+ - 01:30:02 / Synchronisation des catégories modifiées après le 21/11/2026 22:30:21... 
+
+ - 01:30:02 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 01:30:02 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 01:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 01:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 01:30:02 / Synchronisation des articles modifiés après le 21/11/2026 22:30:21... 
+
+ - 01:30:02 / Nombre d'éléments "Article" à traiter : 0
+ - 01:30:02 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 01:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 01:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 01:30:02 / Synchronisation des stocks articles modifiés après le 21/11/2026 22:30:21... 
+
+ - 01:30:03 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 01:30:03 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 01:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 01:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 01:30:03 / Synchronisation des statuts modifiés après le 21/11/2026 22:30:21... 
+
+ - 01:30:03 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 01:30:03 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 01:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 01:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 01:30:03 / Synchronisation des données ERP : Fin de traitement 
+
+ - 01:30:03 / Fermeture de XY-Connect...
+ - 02:30:00 / Lancement de XY-Connect...
+ - 02:30:05 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 02:30:05 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 02:30:05 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 02:30:05 / Import des commandes Web : Début de traitement 
+ - 02:30:05 / Import des commandes Web : 0 commandes à importer !
+ - 02:30:07 / Import des commandes Web : Fin de traitement 
+
+ - 02:30:07 / Synchronisation des données ERP : Début de traitement 
+ - 02:30:07 / Synchronisation des catégories modifiées après le 22/11/2026 01:30:02... 
+
+ - 02:30:07 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 02:30:07 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 02:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 02:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 02:30:07 / Synchronisation des articles modifiés après le 22/11/2026 01:30:02... 
+
+ - 02:30:07 / Nombre d'éléments "Article" à traiter : 0
+ - 02:30:07 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 02:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 02:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 02:30:07 / Synchronisation des stocks articles modifiés après le 22/11/2026 01:30:02... 
+
+ - 02:30:07 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 02:30:07 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 02:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 02:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 02:30:07 / Synchronisation des statuts modifiés après le 22/11/2026 01:30:03... 
+
+ - 02:30:07 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 02:30:07 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 02:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 02:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 02:30:07 / Synchronisation des données ERP : Fin de traitement 
+
+ - 02:30:07 / Fermeture de XY-Connect...
+ - 03:30:00 / Lancement de XY-Connect...
+ - 03:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 03:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 03:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 03:30:00 / Import des commandes Web : Début de traitement 
+ - 03:30:01 / Import des commandes Web : 0 commandes à importer !
+ - 03:30:02 / Import des commandes Web : Fin de traitement 
+
+ - 03:30:02 / Synchronisation des données ERP : Début de traitement 
+ - 03:30:02 / Synchronisation des catégories modifiées après le 22/11/2026 02:30:07... 
+
+ - 03:30:03 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 03:30:03 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 03:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 03:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 03:30:03 / Synchronisation des articles modifiés après le 22/11/2026 02:30:07... 
+
+ - 03:30:03 / Nombre d'éléments "Article" à traiter : 0
+ - 03:30:03 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 03:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 03:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 03:30:03 / Synchronisation des stocks articles modifiés après le 22/11/2026 02:30:07... 
+
+ - 03:30:03 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 03:30:03 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 03:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 03:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 03:30:03 / Synchronisation des statuts modifiés après le 22/11/2026 02:30:07... 
+
+ - 03:30:03 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 03:30:03 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 03:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 03:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 03:30:03 / Synchronisation des données ERP : Fin de traitement 
+
+ - 03:30:03 / Fermeture de XY-Connect...
+ - 04:30:00 / Lancement de XY-Connect...
+ - 04:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 04:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 04:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 04:30:00 / Import des commandes Web : Début de traitement 
+ - 04:30:01 / Import des commandes Web : 0 commandes à importer !
+ - 04:30:02 / Import des commandes Web : Fin de traitement 
+
+ - 04:30:02 / Synchronisation des données ERP : Début de traitement 
+ - 04:30:02 / Synchronisation des catégories modifiées après le 22/11/2026 03:30:02... 
+
+ - 04:30:02 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 04:30:02 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 04:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 04:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 04:30:02 / Synchronisation des articles modifiés après le 22/11/2026 03:30:03... 
+
+ - 04:30:02 / Nombre d'éléments "Article" à traiter : 0
+ - 04:30:02 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 04:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 04:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 04:30:03 / Synchronisation des stocks articles modifiés après le 22/11/2026 03:30:03... 
+
+ - 04:30:03 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 04:30:03 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 04:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 04:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 04:30:03 / Synchronisation des statuts modifiés après le 22/11/2026 03:30:03... 
+
+ - 04:30:03 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 04:30:03 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 04:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 04:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 04:30:03 / Synchronisation des données ERP : Fin de traitement 
+
+ - 04:30:03 / Fermeture de XY-Connect...
+ - 05:30:00 / Lancement de XY-Connect...
+ - 05:30:05 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 05:30:05 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 05:30:05 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 05:30:05 / Import des commandes Web : Début de traitement 
+ - 05:31:01 / Erreur lors de la récupération du fichier {clients / commandes} ! Le serveur distant a retourné une erreur : (503) Serveur non disponible. : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 05:31:01 / 
+ - 05:31:01 / Import des commandes Web : Fin de traitement 
+
+ - 05:31:01 / Fermeture de XY-Connect...
+ - 05:31:01 / Erreur interne ! : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 05:31:02 / 
+ - 06:30:00 / Lancement de XY-Connect...
+ - 06:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 06:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 06:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 06:30:00 / Import des commandes Web : Début de traitement 
+ - 06:30:48 / Import des commandes Web : 0 commandes à importer !
+ - 06:30:50 / Import des commandes Web : Fin de traitement 
+
+ - 06:30:50 / Synchronisation des données ERP : Début de traitement 
+ - 06:30:50 / Synchronisation des catégories modifiées après le 22/11/2026 04:30:02... 
+
+ - 06:30:50 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 06:30:50 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 06:30:50 / Nombre de synchronisations effectuées avec succès : 0
+ - 06:30:50 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 06:30:50 / Synchronisation des articles modifiés après le 22/11/2026 04:30:02... 
+
+ - 06:30:50 / Nombre d'éléments "Article" à traiter : 0
+ - 06:30:50 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 06:30:51 / Nombre de synchronisations effectuées avec succès : 0
+ - 06:30:51 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 06:30:51 / Synchronisation des stocks articles modifiés après le 22/11/2026 04:30:03... 
+
+ - 06:30:51 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 06:30:51 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 06:30:51 / Nombre de synchronisations effectuées avec succès : 0
+ - 06:30:51 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 06:30:51 / Synchronisation des statuts modifiés après le 22/11/2026 04:30:03... 
+
+ - 06:30:51 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 06:30:51 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 06:30:51 / Nombre de synchronisations effectuées avec succès : 0
+ - 06:30:51 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 06:30:51 / Synchronisation des données ERP : Fin de traitement 
+
+ - 06:30:51 / Fermeture de XY-Connect...
+ - 07:30:00 / Lancement de XY-Connect...
+ - 07:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 07:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 07:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 07:30:00 / Import des commandes Web : Début de traitement 
+ - 07:30:46 / Import des commandes Web : 0 commandes à importer !
+ - 07:30:47 / Import des commandes Web : Fin de traitement 
+
+ - 07:30:47 / Synchronisation des données ERP : Début de traitement 
+ - 07:30:47 / Synchronisation des catégories modifiées après le 22/11/2026 06:30:50... 
+
+ - 07:30:47 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 07:30:47 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 07:30:47 / Nombre de synchronisations effectuées avec succès : 0
+ - 07:30:47 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 07:30:47 / Synchronisation des articles modifiés après le 22/11/2026 06:30:50... 
+
+ - 07:30:47 / Nombre d'éléments "Article" à traiter : 0
+ - 07:30:47 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 07:30:47 / Nombre de synchronisations effectuées avec succès : 0
+ - 07:30:47 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 07:30:47 / Synchronisation des stocks articles modifiés après le 22/11/2026 06:30:51... 
+
+ - 07:30:47 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 07:30:47 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 07:30:47 / Nombre de synchronisations effectuées avec succès : 0
+ - 07:30:47 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 07:30:48 / Synchronisation des statuts modifiés après le 22/11/2026 06:30:51... 
+
+ - 07:30:48 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 07:30:48 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 07:30:48 / Nombre de synchronisations effectuées avec succès : 0
+ - 07:30:48 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 07:30:48 / Synchronisation des données ERP : Fin de traitement 
+
+ - 07:30:48 / Fermeture de XY-Connect...
+ - 08:30:00 / Lancement de XY-Connect...
+ - 08:30:04 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 08:30:04 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 08:30:04 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 08:30:04 / Import des commandes Web : Début de traitement 
+ - 08:30:05 / Import des commandes Web : 0 commandes à importer !
+ - 08:30:06 / Import des commandes Web : Fin de traitement 
+
+ - 08:30:06 / Synchronisation des données ERP : Début de traitement 
+ - 08:30:06 / Synchronisation des catégories modifiées après le 22/11/2026 07:30:47... 
+
+ - 08:30:06 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 08:30:06 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 08:30:06 / Nombre de synchronisations effectuées avec succès : 0
+ - 08:30:06 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 08:30:06 / Synchronisation des articles modifiés après le 22/11/2026 07:30:47... 
+
+ - 08:30:06 / Nombre d'éléments "Article" à traiter : 0
+ - 08:30:06 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 08:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 08:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 08:30:07 / Synchronisation des stocks articles modifiés après le 22/11/2026 07:30:47... 
+
+ - 08:30:07 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 08:30:07 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 08:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 08:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 08:30:07 / Synchronisation des statuts modifiés après le 22/11/2026 07:30:47... 
+
+ - 08:30:07 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 08:30:07 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 08:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 08:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 08:30:07 / Synchronisation des données ERP : Fin de traitement 
+
+ - 08:30:07 / Fermeture de XY-Connect...
+ - 09:30:00 / Lancement de XY-Connect...
+ - 09:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 09:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 09:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 09:30:00 / Import des commandes Web : Début de traitement 
+ - 09:30:02 / Import des commandes Web : 0 commandes à importer !
+ - 09:30:03 / Import des commandes Web : Fin de traitement 
+
+ - 09:30:03 / Synchronisation des données ERP : Début de traitement 
+ - 09:30:03 / Synchronisation des catégories modifiées après le 22/11/2026 08:30:06... 
+
+ - 09:30:03 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 09:30:03 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 09:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 09:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 09:30:03 / Synchronisation des articles modifiés après le 22/11/2026 08:30:06... 
+
+ - 09:30:03 / Nombre d'éléments "Article" à traiter : 0
+ - 09:30:03 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 09:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 09:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 09:30:03 / Synchronisation des stocks articles modifiés après le 22/11/2026 08:30:07... 
+
+ - 09:30:03 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 09:30:03 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 09:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 09:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 09:30:03 / Synchronisation des statuts modifiés après le 22/11/2026 08:30:07... 
+
+ - 09:30:04 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 09:30:04 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 09:30:04 / Nombre de synchronisations effectuées avec succès : 0
+ - 09:30:04 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 09:30:04 / Synchronisation des données ERP : Fin de traitement 
+
+ - 09:30:04 / Fermeture de XY-Connect...
+ - 10:30:00 / Lancement de XY-Connect...
+ - 10:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 10:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 10:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 10:30:00 / Import des commandes Web : Début de traitement 
+ - 10:30:47 / Erreur lors de la récupération du fichier {clients / commandes} ! Le serveur distant a retourné une erreur : (503) Serveur non disponible. : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 10:30:47 / 
+ - 10:30:47 / Import des commandes Web : Fin de traitement 
+
+ - 10:30:47 / Fermeture de XY-Connect...
+ - 10:30:47 / Erreur interne ! : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 10:30:47 / 
+ - 11:30:00 / Lancement de XY-Connect...
+ - 11:30:04 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 11:30:04 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 11:30:04 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 11:30:04 / Import des commandes Web : Début de traitement 
+ - 11:31:01 / Erreur lors de la récupération du fichier {clients / commandes} ! Le serveur distant a retourné une erreur : (503) Serveur non disponible. : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 11:31:01 / 
+ - 11:31:01 / Import des commandes Web : Fin de traitement 
+
+ - 11:31:01 / Fermeture de XY-Connect...
+ - 11:31:01 / Erreur interne ! : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 11:31:01 / 
+ - 12:30:00 / Lancement de XY-Connect...
+ - 12:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 12:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 12:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 12:30:00 / Import des commandes Web : Début de traitement 
+ - 12:30:47 / Import des commandes Web : 0 commandes à importer !
+ - 12:30:49 / Import des commandes Web : Fin de traitement 
+
+ - 12:30:49 / Synchronisation des données ERP : Début de traitement 
+ - 12:30:49 / Synchronisation des catégories modifiées après le 22/11/2026 09:30:03... 
+
+ - 12:30:49 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 12:30:49 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 12:30:49 / Nombre de synchronisations effectuées avec succès : 0
+ - 12:30:49 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 12:30:49 / Synchronisation des articles modifiés après le 22/11/2026 09:30:03... 
+
+ - 12:30:49 / Nombre d'éléments "Article" à traiter : 0
+ - 12:30:49 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 12:30:50 / Nombre de synchronisations effectuées avec succès : 0
+ - 12:30:50 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 12:30:50 / Synchronisation des stocks articles modifiés après le 22/11/2026 09:30:03... 
+
+ - 12:30:50 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 12:30:50 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 12:30:50 / Nombre de synchronisations effectuées avec succès : 0
+ - 12:30:50 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 12:30:50 / Synchronisation des statuts modifiés après le 22/11/2026 09:30:03... 
+
+ - 12:30:50 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 12:30:50 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 12:30:50 / Nombre de synchronisations effectuées avec succès : 0
+ - 12:30:50 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 12:30:50 / Synchronisation des données ERP : Fin de traitement 
+
+ - 12:30:50 / Fermeture de XY-Connect...
+ - 13:30:00 / Lancement de XY-Connect...
+ - 13:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 13:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 13:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 13:30:00 / Import des commandes Web : Début de traitement 
+ - 13:30:05 / Import des commandes Web : 0 commandes à importer !
+ - 13:30:06 / Import des commandes Web : Fin de traitement 
+
+ - 13:30:06 / Synchronisation des données ERP : Début de traitement 
+ - 13:30:06 / Synchronisation des catégories modifiées après le 22/11/2026 12:30:49... 
+
+ - 13:30:06 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 13:30:06 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 13:30:06 / Nombre de synchronisations effectuées avec succès : 0
+ - 13:30:06 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 13:30:06 / Synchronisation des articles modifiés après le 22/11/2026 12:30:49... 
+
+ - 13:30:06 / Nombre d'éléments "Article" à traiter : 0
+ - 13:30:06 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 13:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 13:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 13:30:07 / Synchronisation des stocks articles modifiés après le 22/11/2026 12:30:50... 
+
+ - 13:30:07 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 13:30:07 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 13:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 13:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 13:30:07 / Synchronisation des statuts modifiés après le 22/11/2026 12:30:50... 
+
+ - 13:30:07 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 13:30:07 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 13:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 13:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 13:30:07 / Synchronisation des données ERP : Fin de traitement 
+
+ - 13:30:07 / Fermeture de XY-Connect...
+ - 14:30:00 / Lancement de XY-Connect...
+ - 14:30:04 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 14:30:04 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 14:30:04 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 14:30:04 / Import des commandes Web : Début de traitement 
+ - 14:30:05 / Import des commandes Web : 0 commandes à importer !
+ - 14:30:06 / Import des commandes Web : Fin de traitement 
+
+ - 14:30:06 / Synchronisation des données ERP : Début de traitement 
+ - 14:30:06 / Synchronisation des catégories modifiées après le 22/11/2026 13:30:06... 
+
+ - 14:30:06 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 14:30:06 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 14:30:06 / Nombre de synchronisations effectuées avec succès : 0
+ - 14:30:06 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 14:30:06 / Synchronisation des articles modifiés après le 22/11/2026 13:30:06... 
+
+ - 14:30:06 / Nombre d'éléments "Article" à traiter : 0
+ - 14:30:06 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 14:30:06 / Nombre de synchronisations effectuées avec succès : 0
+ - 14:30:06 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 14:30:06 / Synchronisation des stocks articles modifiés après le 22/11/2026 13:30:07... 
+
+ - 14:30:07 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 14:30:07 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 14:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 14:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 14:30:07 / Synchronisation des statuts modifiés après le 22/11/2026 13:30:07... 
+
+ - 14:30:07 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 14:30:07 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 14:30:07 / Nombre de synchronisations effectuées avec succès : 0
+ - 14:30:07 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 14:30:07 / Synchronisation des données ERP : Fin de traitement 
+
+ - 14:30:07 / Fermeture de XY-Connect...
+ - 15:30:00 / Lancement de XY-Connect...
+ - 15:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 15:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 15:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 15:30:00 / Import des commandes Web : Début de traitement 
+ - 15:30:01 / Import des commandes Web : 0 commandes à importer !
+ - 15:30:02 / Import des commandes Web : Fin de traitement 
+
+ - 15:30:02 / Synchronisation des données ERP : Début de traitement 
+ - 15:30:02 / Synchronisation des catégories modifiées après le 22/11/2026 14:30:06... 
+
+ - 15:30:02 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 15:30:02 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 15:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 15:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 15:30:02 / Synchronisation des articles modifiés après le 22/11/2026 14:30:06... 
+
+ - 15:30:02 / Nombre d'éléments "Article" à traiter : 0
+ - 15:30:02 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 15:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 15:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 15:30:02 / Synchronisation des stocks articles modifiés après le 22/11/2026 14:30:06... 
+
+ - 15:30:02 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 15:30:02 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 15:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 15:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 15:30:02 / Synchronisation des statuts modifiés après le 22/11/2026 14:30:07... 
+
+ - 15:30:02 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 15:30:02 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 15:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 15:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 15:30:02 / Synchronisation des données ERP : Fin de traitement 
+
+ - 15:30:02 / Fermeture de XY-Connect...
+ - 16:30:00 / Lancement de XY-Connect...
+ - 16:30:01 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 16:30:01 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 16:30:01 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 16:30:01 / Import des commandes Web : Début de traitement 
+ - 16:30:01 / Import des commandes Web : 0 commandes à importer !
+ - 16:30:03 / Import des commandes Web : Fin de traitement 
+
+ - 16:30:03 / Synchronisation des données ERP : Début de traitement 
+ - 16:30:03 / Synchronisation des catégories modifiées après le 22/11/2026 15:30:02... 
+
+ - 16:30:03 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 16:30:03 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 16:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 16:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 16:30:03 / Synchronisation des articles modifiés après le 22/11/2026 15:30:02... 
+
+ - 16:30:03 / Nombre d'éléments "Article" à traiter : 0
+ - 16:30:03 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 16:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 16:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 16:30:03 / Synchronisation des stocks articles modifiés après le 22/11/2026 15:30:02... 
+
+ - 16:30:03 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 16:30:03 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 16:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 16:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 16:30:03 / Synchronisation des statuts modifiés après le 22/11/2026 15:30:02... 
+
+ - 16:30:03 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 16:30:03 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 16:30:03 / Nombre de synchronisations effectuées avec succès : 0
+ - 16:30:03 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 16:30:03 / Synchronisation des données ERP : Fin de traitement 
+
+ - 16:30:03 / Fermeture de XY-Connect...
+ - 17:30:00 / Lancement de XY-Connect...
+ - 17:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 17:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 17:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 17:30:00 / Import des commandes Web : Début de traitement 
+ - 17:30:46 / Erreur lors de la récupération du fichier {clients / commandes} ! Le serveur distant a retourné une erreur : (503) Serveur non disponible. : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 17:30:46 / 
+ - 17:30:46 / Import des commandes Web : Fin de traitement 
+
+ - 17:30:46 / Fermeture de XY-Connect...
+ - 17:30:46 / Erreur interne ! : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 17:30:46 / 
+ - 18:30:00 / Lancement de XY-Connect...
+ - 18:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 18:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 18:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 18:30:00 / Import des commandes Web : Début de traitement 
+ - 18:30:58 / Import des commandes Web : 0 commandes à importer !
+ - 18:31:00 / Import des commandes Web : Fin de traitement 
+
+ - 18:31:00 / Synchronisation des données ERP : Début de traitement 
+ - 18:31:00 / Synchronisation des catégories modifiées après le 22/11/2026 16:30:03... 
+
+ - 18:31:00 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 18:31:00 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 18:31:00 / Nombre de synchronisations effectuées avec succès : 0
+ - 18:31:00 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 18:31:00 / Synchronisation des articles modifiés après le 22/11/2026 16:30:03... 
+
+ - 18:31:00 / Nombre d'éléments "Article" à traiter : 0
+ - 18:31:00 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 18:31:00 / Nombre de synchronisations effectuées avec succès : 0
+ - 18:31:00 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 18:31:00 / Synchronisation des stocks articles modifiés après le 22/11/2026 16:30:03... 
+
+ - 18:31:00 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 18:31:00 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 18:31:00 / Nombre de synchronisations effectuées avec succès : 0
+ - 18:31:00 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 18:31:00 / Synchronisation des statuts modifiés après le 22/11/2026 16:30:03... 
+
+ - 18:31:00 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 18:31:00 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 18:31:00 / Nombre de synchronisations effectuées avec succès : 0
+ - 18:31:00 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 18:31:00 / Synchronisation des données ERP : Fin de traitement 
+
+ - 18:31:00 / Fermeture de XY-Connect...
+ - 19:30:00 / Lancement de XY-Connect...
+ - 19:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 19:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 19:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 19:30:00 / Import des commandes Web : Début de traitement 
+ - 19:30:01 / Import des commandes Web : 0 commandes à importer !
+ - 19:30:02 / Import des commandes Web : Fin de traitement 
+
+ - 19:30:02 / Synchronisation des données ERP : Début de traitement 
+ - 19:30:02 / Synchronisation des catégories modifiées après le 22/11/2026 18:31:00... 
+
+ - 19:30:02 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 19:30:02 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 19:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 19:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 19:30:02 / Synchronisation des articles modifiés après le 22/11/2026 18:31:00... 
+
+ - 19:30:02 / Nombre d'éléments "Article" à traiter : 0
+ - 19:30:02 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 19:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 19:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 19:30:02 / Synchronisation des stocks articles modifiés après le 22/11/2026 18:31:00... 
+
+ - 19:30:02 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 19:30:02 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 19:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 19:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 19:30:02 / Synchronisation des statuts modifiés après le 22/11/2026 18:31:00... 
+
+ - 19:30:02 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 19:30:02 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 19:30:02 / Nombre de synchronisations effectuées avec succès : 0
+ - 19:30:02 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 19:30:02 / Synchronisation des données ERP : Fin de traitement 
+
+ - 19:30:02 / Fermeture de XY-Connect...
+ - 20:30:00 / Lancement de XY-Connect...
+ - 20:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 20:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 20:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 20:30:00 / Import des commandes Web : Début de traitement 
+ - 20:30:04 / Import des commandes Web : 0 commandes à importer !
+ - 20:30:05 / Import des commandes Web : Fin de traitement 
+
+ - 20:30:05 / Synchronisation des données ERP : Début de traitement 
+ - 20:30:05 / Synchronisation des catégories modifiées après le 22/11/2026 19:30:02... 
+
+ - 20:30:05 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 20:30:05 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 20:30:05 / Nombre de synchronisations effectuées avec succès : 0
+ - 20:30:05 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 20:30:05 / Synchronisation des articles modifiés après le 22/11/2026 19:30:02... 
+
+ - 20:30:05 / Nombre d'éléments "Article" à traiter : 0
+ - 20:30:05 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 20:30:06 / Nombre de synchronisations effectuées avec succès : 0
+ - 20:30:06 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 20:30:06 / Synchronisation des stocks articles modifiés après le 22/11/2026 19:30:02... 
+
+ - 20:30:06 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 20:30:06 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 20:30:06 / Nombre de synchronisations effectuées avec succès : 0
+ - 20:30:06 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 20:30:06 / Synchronisation des statuts modifiés après le 22/11/2026 19:30:02... 
+
+ - 20:30:06 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 20:30:06 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 20:30:06 / Nombre de synchronisations effectuées avec succès : 0
+ - 20:30:06 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 20:30:06 / Synchronisation des données ERP : Fin de traitement 
+
+ - 20:30:06 / Fermeture de XY-Connect...
+ - 21:30:00 / Lancement de XY-Connect...
+ - 21:30:01 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 21:30:01 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 21:30:01 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 21:30:01 / Import des commandes Web : Début de traitement 
+ - 21:31:02 / Erreur lors de la récupération du fichier {clients / commandes} ! Le serveur distant a retourné une erreur : (503) Serveur non disponible. : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 21:31:02 / 
+ - 21:31:02 / Import des commandes Web : Fin de traitement 
+
+ - 21:31:02 / Fermeture de XY-Connect...
+ - 21:31:02 / Erreur interne ! : Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+ - 21:31:02 / 
+ - 22:30:00 / Lancement de XY-Connect...
+ - 22:30:00 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 22:30:00 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 22:30:00 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 22:30:00 / Import des commandes Web : Début de traitement 
+ - 22:30:11 / Import des commandes Web : 0 commandes à importer !
+ - 22:30:13 / Import des commandes Web : Fin de traitement 
+
+ - 22:30:13 / Synchronisation des données ERP : Début de traitement 
+ - 22:30:13 / Synchronisation des catégories modifiées après le 22/11/2026 20:30:05... 
+
+ - 22:30:13 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 22:30:13 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 22:30:13 / Nombre de synchronisations effectuées avec succès : 0
+ - 22:30:13 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 22:30:13 / Synchronisation des articles modifiés après le 22/11/2026 20:30:05... 
+
+ - 22:30:13 / Nombre d'éléments "Article" à traiter : 0
+ - 22:30:13 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 22:30:13 / Nombre de synchronisations effectuées avec succès : 0
+ - 22:30:13 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 22:30:13 / Synchronisation des stocks articles modifiés après le 22/11/2026 20:30:06... 
+
+ - 22:30:13 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 22:30:13 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 22:30:13 / Nombre de synchronisations effectuées avec succès : 0
+ - 22:30:13 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 22:30:13 / Synchronisation des statuts modifiés après le 22/11/2026 20:30:06... 
+
+ - 22:30:13 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 22:30:13 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 22:30:13 / Nombre de synchronisations effectuées avec succès : 0
+ - 22:30:13 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 22:30:13 / Synchronisation des données ERP : Fin de traitement 
+
+ - 22:30:13 / Fermeture de XY-Connect...
+ - 23:30:00 / Lancement de XY-Connect...
+ - 23:30:05 / Version du connecteur : XYConnect_SageOM Premium (Version 1.3.7.1457)
+ - 23:30:05 / Informations Client : Labidi Youssef (laabidi.youcef@smarterlife.fr) - SmarterLife (https://store.sonomusic.tn/)
+
+ - 23:30:05 / Traitement automatique avec les paramètres : C:\Program Files (x86)\XYConnect\XYConnect_SageOM.exe /AUTOCOMPLETE ...
+
+ - 23:30:05 / Import des commandes Web : Début de traitement 
+ - 23:30:42 / Import des commandes Web : 0 commandes à importer !
+ - 23:30:43 / Import des commandes Web : Fin de traitement 
+
+ - 23:30:43 / Synchronisation des données ERP : Début de traitement 
+ - 23:30:43 / Synchronisation des catégories modifiées après le 22/11/2026 22:30:13... 
+
+ - 23:30:43 / Nombre d'éléments "CategorieCatalogue" à traiter : 0
+ - 23:30:43 / Nombre d'éléments "CategorieCatalogue" à synchroniser : 0
+
+ - 23:30:43 / Nombre de synchronisations effectuées avec succès : 0
+ - 23:30:43 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 23:30:43 / Synchronisation des articles modifiés après le 22/11/2026 22:30:13... 
+
+ - 23:30:43 / Nombre d'éléments "Article" à traiter : 0
+ - 23:30:43 / Nombre d'éléments "Article" à synchroniser : 0 / 0
+
+ - 23:30:43 / Nombre de synchronisations effectuées avec succès : 0
+ - 23:30:43 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 23:30:43 / Synchronisation des stocks articles modifiés après le 22/11/2026 22:30:13... 
+
+ - 23:30:43 / Nombre d'éléments "ArticleStock" à traiter : 0
+ - 23:30:43 / Nombre d'éléments "ArticleStock" à synchroniser : 0 / 0
+
+ - 23:30:43 / Nombre de synchronisations effectuées avec succès : 0
+ - 23:30:43 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 23:30:43 / Synchronisation des statuts modifiés après le 22/11/2026 22:30:13... 
+
+ - 23:30:43 / Nombre d'éléments "StatutCommande" à traiter : 0
+ - 23:30:43 / Nombre d'éléments "StatutCommande" à synchroniser : 0
+
+ - 23:30:43 / Nombre de synchronisations effectuées avec succès : 0
+ - 23:30:43 / Nombre de synchronisations effectuées avec erreur : 0
+
+ - 23:30:43 / Synchronisation des données ERP : Fin de traitement 
+
+ - 23:30:43 / Fermeture de XY-Connect...

@@ -1,0 +1,130 @@
+﻿ - 11:30:03 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 11:30:04 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 11:30:05 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 11:30:05 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:06 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:07 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:08 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:09 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:12 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:12 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:13 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:13 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 12:30:18 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 13:30:06 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 13:30:07 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 15:30:15 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 16:30:04 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 16:30:04 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 16:30:05 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 16:30:06 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 16:30:06 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 17:30:08 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 17:30:08 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 17:30:09 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 17:30:09 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+
+ - 17:30:10 / Le serveur distant a retourné une erreur : (500) Erreur interne du serveur.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.PostFileToUri(String p_fileName, String p_CodeObject)
+System
+

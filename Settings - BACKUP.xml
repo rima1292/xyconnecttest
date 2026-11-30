@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<ApplicationSettings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Id>bGFhYmlkaS55b3VjZWZAc21hcnRlcmxpZmUuZnI=</Id>
+  <ERPType>SageOdbc</ERPType>
+  <WebSite>https://store.sonomusic.tn/</WebSite>
+  <Token>68fVkzFqb0aYyIkbUJRtBA==</Token>
+  <ImportUser>SALMA</ImportUser>
+  <ImportPassword />
+  <ImportPathGCM>C:\SAGE\SONO_STORE.gcm</ImportPathGCM>
+  <ImportPathMAE>C:\SAGE\SONO_STORE.mae</ImportPathMAE>
+  <ExportDsn>SONO_STORE</ExportDsn>
+  <ExportUser />
+  <ExportPassword />
+  <DateDernierExportModule>MDQvMTEvMjAyNiAyMzoyOTo0NA==</DateDernierExportModule>
+  <FlagLancement>1</FlagLancement>
+  <FermetureAutomatique>true</FermetureAutomatique>
+  <DatesFlux>
+    <DateDernierExportCatalogue>2026-11-04T23:29:54.556669+01:00</DateDernierExportCatalogue>
+    <DateDernierExportArticle>2026-11-04T23:29:54.8691754+01:00</DateDernierExportArticle>
+    <DateDernierExportStocks>2026-11-04T23:29:57.3692588+01:00</DateDernierExportStocks>
+    <DateDernierExportStatuts>2024-12-19T17:30:05.683099+01:00</DateDernierExportStatuts>
+    <DateDernierExportClients>2000-01-01T00:00:00</DateDernierExportClients>
+    <DateDernierExportFactures>2000-01-01T00:00:00</DateDernierExportFactures>
+  </DatesFlux>
+  <ArticleSettings>
+    <Catalogues>true</Catalogues>
+    <CodeDepot>1;2;3;4;5;</CodeDepot>
+    <CalculStock>0</CalculStock>
+    <CalculPoids>1</CalculPoids>
+    <CategorieTarifPublic />
+    <Categories>false</Categories>
+    <CategoriesTarifaires />
+    <LibellesDimensions>false</LibellesDimensions>
+  </ArticleSettings>
+  <StatutCommandeSettings>
+    <BonCommande>0</BonCommande>
+    <PreparationLivraison>3</PreparationLivraison>
+    <BonLivraison>4</BonLivraison>
+    <Facture>5</Facture>
+  </StatutCommandeSettings>
+  <CommandeSettings>
+    <ArticleDivers>MMPOSE</ArticleDivers>
+    <ArticleRemise>ZREMISE</ArticleRemise>
+    <ArticleFraisPort>ZPORT</ArticleFraisPort>
+    <Souche>0</Souche>
+    <Depot>1</Depot>
+    <FactEntete>true</FactEntete>
+    <CommentairePaiement>false</CommentairePaiement>
+    <TTC>false</TTC>
+    <PrefixeCommandeERP>WEB</PrefixeCommandeERP>
+  </CommandeSettings>
+  <ClientSettings>
+    <UtilisationCodeClientDivers>true</UtilisationCodeClientDivers>
+    <CodeDivers>41110496</CodeDivers>
+    <PrefixeCodeClientERP>WEB</PrefixeCodeClientERP>
+    <LongueurCodeClientERP>8</LongueurCodeClientERP>
+    <MajClient>false</MajClient>
+    <AdrLivrPrinc>false</AdrLivrPrinc>
+  </ClientSettings>
+  <Sequence>0</Sequence>
+  <SequenceWait>0</SequenceWait>
+  <NbEnvoiFactures>0</NbEnvoiFactures>
+  <NbJourFactures>0</NbJourFactures>
+  <Timeout>0</Timeout>
+</ApplicationSettings>

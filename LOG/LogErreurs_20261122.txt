@@ -1,0 +1,114 @@
+﻿ - 00:31:01 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.GetStreamFromUri(String p_uri)
+   à DAL.ImportOperation.ImportCommandes()
+System
+
+ - 00:31:01 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à DAL.ImportOperation.ImportCommandes()
+   à DAL.ImportOperation.Start()
+   à DAL.AutomaticImport.Start()
+   à XYConnect.App.ModeAutomatique()
+   à XYConnect.App.Application_Startup(Object sender, StartupEventArgs e)
+   à System.Windows.Application.OnStartup(StartupEventArgs e)
+   à XYConnect.App.OnStartup(StartupEventArgs e)
+   à System.Windows.Application.<.ctor>b__1_0(Object unused)
+   à System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   à System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+DAL
+
+ - 05:31:01 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.GetStreamFromUri(String p_uri)
+   à DAL.ImportOperation.ImportCommandes()
+System
+
+ - 05:31:02 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à DAL.ImportOperation.ImportCommandes()
+   à DAL.ImportOperation.Start()
+   à DAL.AutomaticImport.Start()
+   à XYConnect.App.ModeAutomatique()
+   à XYConnect.App.Application_Startup(Object sender, StartupEventArgs e)
+   à System.Windows.Application.OnStartup(StartupEventArgs e)
+   à XYConnect.App.OnStartup(StartupEventArgs e)
+   à System.Windows.Application.<.ctor>b__1_0(Object unused)
+   à System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   à System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+DAL
+
+ - 10:30:47 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.GetStreamFromUri(String p_uri)
+   à DAL.ImportOperation.ImportCommandes()
+System
+
+ - 10:30:47 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à DAL.ImportOperation.ImportCommandes()
+   à DAL.ImportOperation.Start()
+   à DAL.AutomaticImport.Start()
+   à XYConnect.App.ModeAutomatique()
+   à XYConnect.App.Application_Startup(Object sender, StartupEventArgs e)
+   à System.Windows.Application.OnStartup(StartupEventArgs e)
+   à XYConnect.App.OnStartup(StartupEventArgs e)
+   à System.Windows.Application.<.ctor>b__1_0(Object unused)
+   à System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   à System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+DAL
+
+ - 11:31:01 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.GetStreamFromUri(String p_uri)
+   à DAL.ImportOperation.ImportCommandes()
+System
+
+ - 11:31:01 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à DAL.ImportOperation.ImportCommandes()
+   à DAL.ImportOperation.Start()
+   à DAL.AutomaticImport.Start()
+   à XYConnect.App.ModeAutomatique()
+   à XYConnect.App.Application_Startup(Object sender, StartupEventArgs e)
+   à System.Windows.Application.OnStartup(StartupEventArgs e)
+   à XYConnect.App.OnStartup(StartupEventArgs e)
+   à System.Windows.Application.<.ctor>b__1_0(Object unused)
+   à System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   à System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+DAL
+
+ - 17:30:46 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.GetStreamFromUri(String p_uri)
+   à DAL.ImportOperation.ImportCommandes()
+System
+
+ - 17:30:46 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à DAL.ImportOperation.ImportCommandes()
+   à DAL.ImportOperation.Start()
+   à DAL.AutomaticImport.Start()
+   à XYConnect.App.ModeAutomatique()
+   à XYConnect.App.Application_Startup(Object sender, StartupEventArgs e)
+   à System.Windows.Application.OnStartup(StartupEventArgs e)
+   à XYConnect.App.OnStartup(StartupEventArgs e)
+   à System.Windows.Application.<.ctor>b__1_0(Object unused)
+   à System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   à System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+DAL
+
+ - 21:31:02 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à System.Net.HttpWebRequest.GetResponse()
+   à Utilitaires.HttpClient.GetStreamFromUri(String p_uri)
+   à DAL.ImportOperation.ImportCommandes()
+System
+
+ - 21:31:02 / Le serveur distant a retourné une erreur : (503) Serveur non disponible.
+   à DAL.ImportOperation.ImportCommandes()
+   à DAL.ImportOperation.Start()
+   à DAL.AutomaticImport.Start()
+   à XYConnect.App.ModeAutomatique()
+   à XYConnect.App.Application_Startup(Object sender, StartupEventArgs e)
+   à System.Windows.Application.OnStartup(StartupEventArgs e)
+   à XYConnect.App.OnStartup(StartupEventArgs e)
+   à System.Windows.Application.<.ctor>b__1_0(Object unused)
+   à System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   à System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+DAL
+
